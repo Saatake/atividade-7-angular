@@ -1,0 +1,104 @@
+.app-container {
+  padding: 60px 20px;
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+}
+
+.main-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.main-header h1 {
+  font-size: 2rem;
+  color: #dd0031;
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+
+.main-header p {
+  color: #64748b;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.content-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #334155;
+  border-left: 4px solid #dd0031;
+  padding-left: 12px;
+}
+
+.input-box {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-box input:focus {
+  border-color: #dd0031;
+}
+
+button {
+  background-color: #dd0031;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #b80028;
+}
+
+.project-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list-item {
+  padding: 12px;
+  background: #f1f5f9;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
